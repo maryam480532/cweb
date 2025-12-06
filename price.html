@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    #header {
+        background-color: white;
+        width: 100%;
+        height: 90px;
+        display: inline-flex;
+ }
+
+    .logo {
+        width: 30%;
+    }
+
+ .menu-ul {
+        display: inline-flex;
+        padding-left: 180px;
+        padding-top: 20px;
+    }
+
+.menu-li {
+        padding: 15px;
+        font-size: 25px;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+.about-hero {
+    position: relative;
+    width: 100%;
+    height: 70vh;
+    background: url("img/image_7.jpg.webp") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.about-hero .overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 50, 100, 0.35);  
+}
+
+.about-hero .content {
+    position: relative;
+    text-align: center;
+    color: #fff;
+}
+.abt{
+    font-size: 14px;
+    letter-spacing: 1px;
+    margin-bottom: 5px;
+}
+.about-hero h1 {
+    font-size: 60px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+        .pricing-container {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .pricing-card {
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            padding: 30px;
+            text-align: center;
+            width: 250px;
+        }
+
+        .pricing-card h3 {
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+            color: #333;
+        }
+
+        .price {
+            font-size: 2rem;
+            font-weight: bold;
+            color: #000;
+            margin-bottom: 20px;
+        }
+
+        .price span {
+            font-size: 1rem;
+            color: #666;
+        }
+
+        .features {
+            list-style: none;
+            margin-bottom: 30px;
+            text-align: left;
+        }
+
+        .features li {
+            margin-bottom: 10px;
+            font-size: 0.9rem;
+            color: #555;
+        }
+
+        .btn {
+            text-decoration: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            font-weight: bold;
+            display: inline-block;
+        }
+
+        .btn-green {
+            background: #4CAF50;
+            color: white;
+        }
+
+        .btn-blue {
+            background: #2196F3;
+            color: white;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+            font-size: 1.5rem;
+            color: #333;
+        }
+        .footer-section {
+    background: url("img/images (1).png") cover, center, no-repeat 
+    width: 100%;
+    color: #fff;
+    position: relative;
+}
+.footer-overlay {
+    background: rgba(17, 17, 17, 0.8);
+    padding-top: 40px;
+    
+}
+.footer-top {
+    text-align: center;
+    padding-bottom: 40px;
+}
+
+.footer-top h4 {
+    letter-spacing: 2px;
+    opacity: 0.8;
+}
+
+.footer-top h2 {
+    font-size: 28px;
+    margin: 10px 0 20px;
+}
+
+.btn-started {
+    background: #fff;
+    color: #7ab3df;
+    padding: 10px 25px;
+    border-radius: 4px;
+    font-weight: bold;
+}
+.footer-main {
+    display: inline-flex;
+    flex-wrap: wrap;
+    padding: 40px 60px;
+}
+
+.footer-column {
+    width: 23%;
+    min-width: 220px;
+}
+.footer-column h3 {
+    border-left: 3px solid #fff;
+    padding-left: 10px;
+    margin-bottom: 15px;
+}
+/* .footer-column ul {
+    padding: 0;
+    list-style: none;
+} */
+
+/* .footer-column ul li {
+    margin-bottom: 8px;
+} */
+.post {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 15px;
+}
+
+.post img {
+    margin-right: 10px;
+    border-radius: 4px;
+}
+
+.post span {
+    font-size: 12px;
+    opacity: 0.8;
+}
+.footer-bottom {
+    background: rgba(107, 156, 206, 0.8);
+    text-align: center;
+    padding: 15px;
+    font-size: 14px;
+}
+    .footer-main {
+  padding: 30px;
+  text-align: left;
+    }
+
+    .footer-column {
+        width:22%;
+        margin-bottom: 25px;
+        margin: 5px;
+      
+    }
+.footer_ul{
+padding: 5px;
+    font-size: 18px;
+    text-align: left;
+
+}
+.ft-li{
+    padding: 2px;
+}
+.ft{
+    color: white;
+}
+
+</style>
+<body>
+    <div id="header">
+        <div class="logo">
+            <img src="img/images (4).png" width="150" height="100" alt="">
+        </div>
+        <div class="menu">
+            <ul style="list-style-type: none;" class="menu-ul">
+                <a href="home.html">
+                    <li class="menu-li">Home</li>
+                </a>
+                <a href="about.html">
+                    <li class="menu-li">About </li>
+                </a>
+                <a href="ser.html">
+                    <li class="menu-li">Services</li>
+                </a>
+
+                <a href="work.html">
+                    <li class="menu-li">Work</li>
+                </a>
+                <a href="blog.html">
+                    <li class="menu-li">Blogs </li>
+                </a>
+                <a href="price.html">
+                    <li class="menu-li">Pricing</li>
+                </a>
+                <a href="cont.html">
+                    <li class="menu-li">Contact us</li>
+                </a>
+            </ul>
+        </div>
+    </div>
+<section class="about-hero">
+        <div class="overlay"></div>
+<div class="content">
+            <p class="abt">HOME > PRICES > </p>
+            <h1>Price</h1>
+        </div>
+        <br><br><br><br><br><br>
+    </section>
+        <h2 class="header">OUR PRICING<br>Find Plan that is Right for You</h2>
+        <div class="pricing-container">
+            <div class="pricing-card">
+                <h3>Free</h3>
+                <div class="price">$50 <span>/mos</span></div>
+                <ul class="features">
+                    <li> Live Chat Support</li>
+                    <li> Minimum of 10 users</li>
+                    <li> Easily Track Payments</li>
+                    <li> Web Conference Support</li>
+                    <li> Group Management of users</li>
+                    <li> Remote Monitory</li>
+                </ul>                                       
+            </div>
+            <div class="pricing-card">
+                <h3>Basic Plan</h3>
+                <div class="price">$79 <span>/mos</span></div>
+                <ul class="features">
+                    <li> Live Chat Support</li>
+                    <li> Minimum of 10 users</li>
+                    <li> Easily Track Payments</li>
+                    <li> Web Conference Support</li>
+                    <li> Group Management of users</li>
+                    <li> Remote Monitory</li>
+                </ul>
+            </div>
+            <div class="pricing-card">
+                <h3>Professional</h3>
+                <div class="price">$89 <span>/mos</span></div>
+                <ul class="features">
+                    <li> Live Chat Support</li>
+                    <li> Minimum of 10 users</li>
+                    <li> Easily Track Payments</li>
+                    <li> Web Conference Support</li>
+                    <li> Group Management of users</li>
+                    <li> Remote Monitory</li>
+                </ul>                                     
+            </div>
+            <div class="pricing-card">
+                <h3>Start Up</h3>
+                <div class="price">$99 <span>/mos</span></div>
+                <ul class="features">
+                    <li> Live Chat Support</li>
+                    <li> Minimum of 10 users</li>
+                    <li> Easily Track Payments</li>
+                    <li> Web Conference Support</li>
+                    <li> Group Management of users</li>
+                    <li> Remote Monitory</li>
+                </ul>                                     
+            </div
+        </div>
+        <footer class="footer-section">
+
+    <div class="footer-overlay">
+        <div class="footer-top">
+            <h4>PREPARE FOR TAKEOFF</h4>
+            <h2>Looking for business opportunity?</h2>
+            <a href="#" class="btn-started">GET STARTED</a>
+        </div>
+
+        <div class="footer-main">
+
+            <div class="footer-column">
+                <h3>UNIONCORP.</h3>
+                <p class="ft">A small river named Duden flows by their place and supplies it with the necessary regelialia.</p>
+            </div>
+
+            <div class="footer-column">
+                <h3>Services</h3>
+                <ul class="footer_ul" style="list-style-type: none;">
+                    <li class="ft-li">Financial Planning</li>
+                    <li class="ft-li">Investments Management</li>
+                    <li class="ft-li">Business Loan</li>
+                    <li class="ft-li">Taxes Consulting</li>
+                    <li class="ft-li">Insurance Consulting</li>
+                    <li class="ft-li">Retirement Planning</li>
+                    <li class="ft-li">Risk Management</li>
+                    <li class="ft-li">Technology Consulting</li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h3>Recent Posts</h3>
+
+                <div class="post">
+                    <p class="ft">Incorporation is a big milestone for business <br>
+                        <span >Jan 27, 2021 • Admin</span>
+                    </p>
+                </div>
+
+                <div class="post">
+                    <p class="ft">Incorporation is a big milestone for business <br>
+                        <span>Jan 27, 2021 • Admin</span>
+                    </p>
+                </div>
+            </div>
+
+            <div class="footer-column">
+                <h3>Have a Questions?</h3>
+                <p class="ft">📍 203 Fake St. Mountain View, San Francisco, California, USA</p>
+                <p class="ft">📞 +2 392 3929 210</p>
+                <p class="ft">📧 info@yourdomain.com</p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p class="ft">Copyright ©2025 All rights reserved | This template is made with by Colorlib</p>
+        </div>
+
+    </div>
+</footer>
+        
+                
+            
+    </div>     
+    
+</body>
+
+</html>
+    </div>
+</body>
+</html>

@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    #header {
+        background-color: white;
+        width: 100%;
+        height: 90px;
+        display: inline-flex;
+ }
+
+    .logo {
+        width: 30%;
+    }
+
+ .menu-ul {
+        display: inline-flex;
+        padding-left: 180px;
+        padding-top: 20px;
+    }
+
+.menu-li {
+        padding: 15px;
+        font-size: 25px;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+.about-hero {
+    position: relative;
+    width: 100%;
+    height: 70vh;
+    background: url("img/image_7.jpg.webp") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.about-hero .overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 50, 100, 0.35);  /* Blue transparent overlay */
+}
+
+.about-hero .content {
+    position: relative;
+    text-align: center;
+    color: #fff;
+}
+.abt{
+    font-size: 14px;
+    letter-spacing: 1px;
+    margin-bottom: 5px;
+}
+.about-hero h1 {
+    font-size: 60px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+.Container {
+  display: flex;
+  padding: 20px;
+}
+
+.content-wrapper {
+  display: flex;
+  background-color:rgb(235, 226, 226);
+}
+
+.Hero-image {
+  width: 50%;
+}
+
+.Text-section {
+  padding: 30px;
+  width: 50%;
+}
+h1 {
+  font-size: 24px;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+p {
+  color: #666;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+     .learn-btn {
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 20px;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+}
+  .learn:hover {
+  background-color: #455b74;
+  }
+  .testimonials {
+  text-align: center;
+  padding: 20px;
+}
+
+.testimonial-container {
+  display: flex;
+}
+
+.testimonial {
+  width: 30%;
+  padding: 10px;
+  background-color: #f9f9f9;
+  border-radius: 5px;
+}
+
+.testimonial.highlighted {
+  background-color: #007bff;
+  color: white;
+}
+
+.testimonial img {
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+}
+.name {
+  font-weight: bold;
+}
+
+.position {
+  font-size: 0.8em;
+  color: #666;
+}
+
+.testimonial.highlighted .position {
+  color: #ccc;
+}
+h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+h3 {
+    font-size: 18px;
+    margin: 10px 0;
+}
+
+p {
+    font-size: 14px;
+    color: #0f0f0f;
+}
+.Container {
+  display: flex;
+  padding: 20px;
+}
+
+.content-wrapper {
+  display: flex;
+  background-color:rgb(235, 226, 226);
+}
+
+.Hero-image {
+  width: 50%;
+}
+
+.Text-section {
+  padding: 30px;
+  width: 50%;
+}
+h1 {font-size: 24px;
+  color: #131314;
+  margin-bottom: 15px;
+}
+
+p {
+  color: #070707;s
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+.watch-video-btn {
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 20px;
+  font-size: 14px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+}
+.watch-video-btn:hover {
+  background-color: #0056b3;
+}
+.play-icon {
+  margin-right: 8px;
+}
+.stats-section{
+    background:#2ea3d6;
+    text-align:center;
+    padding:50px 20px;
+    color:#fff;
+  }
+  .stats-section h3{
+    
+    font-size:12px;
+    letter-spacing:2px;
+    margin:0;
+  }
+  .stats-section h2{
+    font-size:30px;
+    margin:10px 0 30px 0;
+    font-weight:800;
+  }
+
+  .stats-row{
+    display:flex;
+    flex-wrap:wrap;
+    margin:auto;
+  }
+  .stat-box{
+    padding:15px 10px;
+  }
+  .stat-number{
+    font-size:32px;
+    font-weight:800;
+    margin-bottom:6px;
+  }
+  .stat-label{
+    font-size:12px;
+  }
+  .leadership-team {
+    text-align: center;
+    padding: 20px;
+}
+
+.team-members {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.member {
+    margin: 20px;
+    width: 200px;
+}
+
+.member img {
+    border-radius: 50%;
+    width: 100px;
+    height: 100px;
+}
+.footer-section {
+    background: url("img/images (1).png") cover, center, no-repeat 
+    width: 100%;
+    color: #fff;
+    position: relative;
+}
+.footer-overlay {
+    background: rgba(17, 17, 17, 0.8);
+    padding-top: 40px;
+    
+}
+.footer-top {
+    text-align: center;
+    padding-bottom: 40px;
+}
+
+.footer-top h4 {
+    letter-spacing: 2px;
+    opacity: 0.8;
+}
+
+.footer-top h2 {
+    font-size: 28px;
+    margin: 10px 0 20px;
+}
+
+.btn-started {
+    background: #fff;
+    color: #7ab3df;
+    padding: 10px 25px;
+    border-radius: 4px;
+    font-weight: bold;
+}
+.footer-main {
+    display: inline-flex;
+    flex-wrap: wrap;
+    padding: 40px 60px;
+}
+
+.footer-column {
+    width: 23%;
+    min-width: 220px;
+}
+.footer-column h3 {
+    border-left: 3px solid #fff;
+    padding-left: 10px;
+    margin-bottom: 15px;
+}
+/* .footer-column ul {
+    padding: 0;
+    list-style: none;
+} */
+
+/* .footer-column ul li {
+    margin-bottom: 8px;
+} */
+.post {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 15px;
+}
+
+.post img {
+    margin-right: 10px;
+    border-radius: 4px;
+}
+
+.post span {
+    font-size: 12px;
+    opacity: 0.8;
+}
+.footer-bottom {
+    background: rgba(107, 156, 206, 0.8);
+    text-align: center;
+    padding: 15px;
+    font-size: 14px;
+}
+    .footer-main {
+  padding: 30px;
+  text-align: left;
+    }
+
+    .footer-column {
+        width:22%;
+        margin-bottom: 25px;
+        margin: 5px;
+      
+    }
+.footer_ul{
+    padding: 5px;
+    font-size: 18px;
+    text-align: left;
+
+}
+.ft-li{
+    padding: 2px;
+}
+.ft{
+    color: white;
+}
+
+</style>
+<body>
+    <body>
+    <div id="header">
+        <div class="logo">
+            <img src="img/images (4).png" width="150" height="100" alt="">
+        </div>
+        <div class="menu">
+            <ul style="list-style-type: none;" class="menu-ul">
+                <a href="home.html">
+                    <li class="menu-li">Home</li>
+                </a>
+                <a href="about.html">
+                    <li class="menu-li">About </li>
+                </a>
+                <a href="ser.html">
+                    <li class="menu-li">Services</li>
+                </a>
+
+                <a href="work.html">
+                    <li class="menu-li">Work</li>
+                </a>
+                <a href="blog.html">
+                    <li class="menu-li">Blogs </li>
+                </a>
+                <a href="price.html">
+                    <li class="menu-li">Pricing</li>
+                </a>
+                <a href="cont.html">
+                    <li class="menu-li">Contact us</li>
+                </a>
+            </ul>
+        </div>
+    </div>
+    <section class="about-hero">
+        <div class="overlay"></div>
+
+        <div class="content">
+            <p class="abt">HOME > ABOUT US > </p>
+            <h1>About Us</h1>
+        </div>
+    </section>
+<div class="Container">
+    <div class="content-wrapper">
+      <img src="img/istockphoto-1434737732-612x612.jpg"  class="Hero-image">
+      <div class="Text-section">
+       <h6>ABOUT UNION CORPORATION</h6>
+        <h1>More than 40M+ Trusted Our Financial & Conusultation Institution</h1>
+        <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts. Separated they live in Bookmarksgrove right at the coast of the Semantics, a large language ocean.
+A small river named Duden flows by their place and supplies it with the necessary regelialia. It is a paradisematic country, in which roasted parts of sentences fly into your mouth.</p>
+<br><br>
+<button class="learn-btn">LEARN MORE</button>
+        </div>
+    </div>
+</div>
+<section class="testimonials">
+    <h6>TESTIMONIALS</h6>
+  <h2>Happy Customers</h2>
+  <div class="testimonial-container">
+    <div class="testimonial">
+      <img src="img/images (6).jfif" alt="Roger Scott">
+      <blockquote>
+        <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts.</p>
+      </blockquote>
+      <p class="name">Roger Scott</p>
+      <p class="position">Marketing Manager</p>
+    </div>
+    <div class="testimonial highlighted">
+      <img src="img/man-7796384_1280.jpg" alt="Roger Scott">
+      <blockquote>
+        <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts.</p>
+      </blockquote>
+      <p class="name">Roger Scott</p>
+      <p class="position">Marketing Manager</p>
+    </div>
+    <div class="testimonial">
+        <img src="img/An-Indian-boy-375075-pixahive-681x1024.jpg" alt="Roger Scott">
+      <blockquote>
+        <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts.</p>
+      </blockquote>
+      <p class="name">Roger Scott</p>
+      <p class="position">Marketing Manager</p>
+    </div>
+  </div>
+  <div class="Container">
+    <div class="content-wrapper">
+      <img src="img/WhatsApp Image 2025-11-30 at 6.19.17 AM.jpeg"  class="Hero-image">
+      <div class="Text-section">
+       <h6>ABOUT UNION CORPORATION</h6>
+        <h1>Quality Makes the Belief for Customers</h1>
+        <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts. Separated they live in Bookmarkgrove right at the coast of the Semantics, a large language ocean.</p>
+        <button class="watch-video-btn">
+          <span>▶</span> Watch Video
+        </button>
+      </div>
+    </div>
+       </div>
+       <section class="stats-section">
+  <h3>GREAT REVIEWS FOR OUR SERVICES</h3>
+  <h2>Technical Statistics</h2>
+
+  <div class="stats-row">
+    <div class="stat-box">
+      <div class="stat-number">60</div>
+      <div class="stat-label">Year of Experienced</div>
+    </div>
+
+    <div class="stat-box">
+      <div class="stat-number">9,200</div>
+      <div class="stat-label">Satisfied Customers</div>
+    </div>
+
+    <div class="stat-box">
+      <div class="stat-number">5,800</div>
+      <div class="stat-label">Project Completed</div>
+    </div>
+
+    <div class="stat-box">
+      <div class="stat-number">100</div>
+      <div class="stat-label">Get Awards</div>
+    </div>
+  </div>
+</section>
+<div class="leadership-team">
+        <h2>Our Leadership Team</h2>
+        <div class="team-members">
+            <div class="member">
+                <img src="img/premium_photo-1661508620175-3ae20da61cda.jfif" alt="Jason Smith">
+                <h3>Jason Smith</h3>
+                <p>President & CEO</p>
+                <div class="social-links">
+                    <a href="                                                   
+                    <a href="#" target="_blank"><i class="icon-facebook"></i></a>
+                    <a href="                                                     
+                    <a href="#" target="_blank"><i class="icon-linkedin"></i></a>
+                </div>
+                <p>I am an ambitious workaholic, but apart from that, pretty simple person.</p>
+            </div>
+            <div class="member">
+                <img src="img/premium_photo-1682096592504-5bc960bea6d7.jfif" alt="Jeffrey Rockenson">
+                <h3>Jeffrey Rockenson</h3>
+                <p>Executive Vice President</p>
+                <div class="social-links">
+                    <a href="                                                   
+                    <a href="#" target="_blank"><i class="icon-facebook"></i></a>
+                    <a href="                                                     
+                    <a href="#" target="_blank"><i class="icon-linkedin"></i></a>
+                </div>
+                <p>I am an ambitious workaholic, but apart from that, pretty simple person.</p>
+            </div>
+            <div class="member">
+                <img src="img/gettyimages-2166213828-612x612.jpg" alt="Jason Smith">
+                <h3>Jason Smith</h3>
+                <p>General Manager</p>
+                <div class="social-links">
+                    <a href="                                                   
+                    <a href="#" target="_blank"><i class="icon-facebook"></i></a>
+                    <a href="                                                     
+                    <a href="#" target="_blank"><i class="icon-linkedin"></i></a>
+                </div>
+                <p>I am an ambitious workaholic, but apart from that, pretty simple person.</p>
+            </div>
+            <div class="member">
+                <img src="img/istockphoto-1464539429-612x612.jpg" alt="Jason Smith">
+                <h3>Jason Smith</h3>
+                <p>Strategic Consultant</p>
+                <div class="social-links">
+                    <a href="                                                   
+                    <a href="#" target="_blank"><i class="icon-facebook"></i></a>
+                    <a href="                                                     
+                    <a href="#" target="_blank"><i class="icon-linkedin"></i></a>
+                </div>
+                <p>I am an ambitious workaholic, but apart from that, pretty simple person.</p>
+            </div>
+            <div class="member">
+                <img src="img/a8554f2228d27565d6e732ff592bcb71.jpg" alt="">
+                <h3>Jason Smith</h3>
+                <p>President & CEO</p>
+                <div class="social-links">
+                    <a href=""
+                    <a href="#" target="_blank"><i class="icon-facebook"></i></a>
+                    <a href="                                                     
+                    <a href="#" target="_blank"><i class="icon-linkedin"></i></a>
+                </div>
+                <p>I am an ambitious workaholic, but apart from that, pretty simple person.</p>
+            </div>
+            <div class="member">
+                <img src="img/istockphoto-831902150-612x612.jpg" alt="">
+                <h3>Jeffrey Rockenson</h3>
+                <p>Executive Vice President</p>
+                <div class="social-links">
+                    <a href=""
+                    <a href="#" target="_blank"><i class="icon-facebook"></i></a>
+                    <a href="                                                     
+                    <a href="#" target="_blank"><i class="icon-linkedin"></i></a>
+                </div>
+                <p>I am an ambitious workaholic, but apart from that, pretty simple person.</p>
+            </div>
+            <div class="member">
+                <img src="img/young-handsome-man-wearing-suit_1029679-56138.avif" alt="">
+                <h3>Jason Smith</h3>
+                <p>General Manager</p>
+                <div class="social-links">
+                    <a href=""
+                    <a href="#" target="_blank"><i class="icon-facebook"></i></a>
+                    <a href="                                                     
+                    <a href="#" target="_blank"><i class="icon-linkedin"></i></a>
+                </div>
+                <p>I am an ambitious workaholic, but apart from that, pretty simple person.</p>
+            </div>
+            <div class="member">
+                <img src="img/handsome-business-man-suit_1303-11245.avif" alt="">
+                <h3>Jason Smith</h3>
+                <p>Strategic Consultant</p>
+                <div class="social-links">
+                    <a href=""
+                    <a href="#" target="_blank"><i class="icon-facebook"></i></a>
+                    <a href="                                                     
+                    <a href="#" target="_blank"><i class="icon-linkedin"></i></a>
+                </div>
+                <p>I am an ambitious workaholic, but apart from that, pretty simple person.</p>
+            </div>
+        </div>
+        <footer class="footer-section">
+
+    <div class="footer-overlay">
+        <div class="footer-top">
+            <h4>PREPARE FOR TAKEOFF</h4>
+            <h2>Looking for business opportunity?</h2>
+            <a href="#" class="btn-started">GET STARTED</a>
+        </div>
+
+        <div class="footer-main">
+
+            <div class="footer-column">
+                <h3>UNIONCORP.</h3>
+                <p class="ft">A small river named Duden flows by their place and supplies it with the necessary regelialia.</p>
+            </div>
+
+            <div class="footer-column">
+                <h3>Services</h3>
+                <ul class="footer_ul" style="list-style-type: none;">
+                    <li class="ft-li">Financial Planning</li>
+                    <li class="ft-li">Investments Management</li>
+                    <li class="ft-li">Business Loan</li>
+                    <li class="ft-li">Taxes Consulting</li>
+                    <li class="ft-li">Insurance Consulting</li>
+                    <li class="ft-li">Retirement Planning</li>
+                    <li class="ft-li">Risk Management</li>
+                    <li class="ft-li">Technology Consulting</li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h3>Recent Posts</h3>
+
+                <div class="post">
+                    <p class="ft">Incorporation is a big milestone for business <br>
+                        <span >Jan 27, 2021 • Admin</span>
+                    </p>
+                </div>
+
+                <div class="post">
+                    <p class="ft">Incorporation is a big milestone for business <br>
+                        <span>Jan 27, 2021 • Admin</span>
+                    </p>
+                </div>
+            </div>
+
+            <div class="footer-column">
+                <h3>Have a Questions?</h3>
+                <p class="ft">📍 203 Fake St. Mountain View, San Francisco, California, USA</p>
+                <p class="ft">📞 +2 392 3929 210</p>
+                <p class="ft">📧 info@yourdomain.com</p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p class="ft">Copyright ©2025 All rights reserved | This template is made with by Colorlib</p>
+        </div>
+
+    </div>
+</footer>
+        
+                
+            
+    </div>     
+    
+</body>
+
+</html>
+   
+    
+
+   
+
+    </body>
